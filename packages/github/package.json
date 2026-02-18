@@ -33,9 +33,9 @@
   },
   "dependencies": {
     "@octokit/graphql": "^2.0.1",
-    "@octokit/rest": "^16.15.0"
+    "@octokit/rest": "^22.0.1"
   },
   "devDependencies": {
-    "jest": "^24.7.1"
+    "jest": "^30.2.0"
   }
 }
